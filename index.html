@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AbbVie (ABBV) — DSM Engine Report</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    background: #f4f3ef;
+    padding: 24px 16px;
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem 2rem 2.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .eyebrow { font-size: 11px; color: #6b6b68; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .25rem; }
+  .title { font-size: 26px; font-weight: 600; margin-bottom: .15rem; }
+  .subtitle { font-size: 13px; color: #6b6b68; margin-bottom: 1.5rem; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 5px; letter-spacing: .03em; white-space: normal; max-width: 100%; }
+  .badge-buy { background: #e3f2e8; color: #1e6b3b; }
+  .badge-core { background: #e3edfa; color: #1a5494; }
+  .badge-pass { background: #e3f2e8; color: #1e6b3b; }
+  .badge-warn { background: #fdf0dc; color: #92590f; }
+  .badge-neutral { background: #ececea; color: #555552; }
+  .hdr { font-size: 11px; font-weight: 700; color: #6b6b68; letter-spacing: .08em; text-transform: uppercase; margin: 1.75rem 0 .6rem; border-bottom: 1px solid #e2e1dc; padding-bottom: 5px; }
+  .verdict-block { border: 2px solid #2e9e5b; border-radius: 10px; padding: 1.1rem 1.4rem; margin: 1rem 0; background: #f4fbf6; }
+  .verdict-title { font-size: 21px; font-weight: 700; color: #1e6b3b; }
+  .verdict-sub { font-size: 13px; color: #4a4a47; margin-top: 5px; line-height: 1.6; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: .5rem 0 1rem; table-layout: fixed; }
+  td, th { min-width: 0; }
+  th { text-align: left; color: #6b6b68; font-weight: 600; padding: 6px 8px; border-bottom: 1.5px solid #e2e1dc; word-wrap: break-word; }
+  td { padding: 6px 8px; border-bottom: 1px solid #ececea; vertical-align: top; line-height: 1.55; word-wrap: break-word; overflow-wrap: break-word; }
+  tr:last-child td { border-bottom: none; }
+  .red { color: #b3261e; font-weight: 600; }
+  .grn { color: #1e6b3b; font-weight: 600; }
+  .amb { color: #92590f; font-weight: 600; }
+  .section-note { font-size: 12.5px; color: #4a4a47; line-height: 1.65; margin: .5rem 0; }
+  .triline { border-left: 3px solid #d8d6cf; padding-left: .9rem; margin: .6rem 0; }
+  .triline-lbl { font-size: 11px; font-weight: 700; color: #6b6b68; text-transform: uppercase; letter-spacing:.06em; }
+  .triline-body { font-size: 13px; line-height: 1.65; margin-top: 3px; }
+  .adv { border: 1px solid #e2e1dc; border-radius: 8px; padding: .9rem 1.1rem; margin: .6rem 0; background: #f8f8f6; }
+  .adv-lbl { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #b3261e; margin-bottom: 5px; }
+  .adv-body { font-size: 13px; line-height: 1.65; color: #1a1a1a; }
+  .adv-body p { margin-bottom: .6rem; }
+  .adv-body p:last-child { margin-bottom: 0; }
+  .kv { display: flex; gap: 10px; margin: .3rem 0; font-size: 13px; flex-wrap: wrap; }
+  .kv-k { color: #6b6b68; min-width: 175px; flex-shrink: 0; }
+  .kv-v { font-weight: 600; flex: 1; min-width: 200px; }
+  .footer-note { margin-top: 1.5rem; font-size: 11px; color: #6b6b68; border-top: 1px solid #e2e1dc; padding-top: 10px; line-height: 1.6; }
+  @media (max-width: 600px) {
+    .wrap { padding: 1.25rem 1.1rem 1.75rem; }
+    .title { font-size: 21px; }
+    table, th, td { font-size: 11.5px; }
+    .kv-k { min-width: 130px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Hybrid Portfolio Architect V4.1 — DSM Engine</div>
+  <div class="title">AbbVie (ABBV)</div>
+  <div class="subtitle">Biotechnology &middot; Analysis Date: June 19, 2026 &middot; Price: $216.49</div>
+
+  <div class="verdict-block">
+    <div class="verdict-title">&#10003; BUY (phased entry)</div>
+    <div class="verdict-sub">Classification: LEADERSHIP &middot; Growth sleeve &middot; No active strike alert needed — current price already inside the attractive entry zone</div>
+  </div>
+
+  <div class="hdr">Sector Protocol Activation</div>
+  <div class="section-note">No BDC / REIT / Semiconductor / Industrial-Cyclical protocol applies. Standard Hybrid Operational Protocol governs. Note the unusual capital structure (post-Allergan, near-zero/negative book equity) requires careful interpretation under Module 2 and Module 12 — flagged explicitly below rather than mechanically applying ratios that assume a normal balance sheet.</div>
+
+  <div class="hdr">Module 2 — Safety Score</div>
+  <table>
+    <colgroup><col style="width:46%"><col style="width:34%"><col style="width:20%"></colgroup>
+    <thead><tr><th>Component</th><th>Input</th><th>Score</th></tr></thead>
+    <tbody>
+      <tr><td>Credit Base (S&amp;P A-)</td><td>A- &rarr; 7.0</td><td>7.0</td></tr>
+      <tr><td>Growth Bonus (5-yr Div CAGR ~8%)</td><td>8% &gt; 5%, approaching 10%</td><td class="grn">+1.0</td></tr>
+      <tr><td>Zombified Capital Test</td><td>LT Debt/Capital 97.5% &gt; 60% threshold — but Revenue Growth 8.6% (2025) and 12.4% (Q1'26), well above the 2% test floor</td><td>0.0 (test fails to trigger — see note)</td></tr>
+      <tr><td>AI Displacement Audit</td><td>No AI commoditization pathway for biologics/small-molecule immunology drugs. Not applicable.</td><td>0.0</td></tr>
+      <tr><td><strong>Safety Score</strong></td><td></td><td><strong>8.0 / 10</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="section-note"><strong>Critical interpretation note on capital structure:</strong> ABBV's LT Debt/Capital of 97.5% (and near-zero/negative shareholder equity in 2024–2025, per VL's d1.85/d3270 entries) is an artifact of the 2013 Abbott spinoff and 2020 Allergan acquisition accounting — it is a permanent feature of this specific company's balance sheet, not a signal of operational distress. The Zombified Capital Penalty exists to catch companies with high leverage AND stagnant/declining revenue. ABBV clears revenue growth by a wide margin (8.6% trailing, 10–12% in Q1 2026), so the penalty does not trigger despite the debt ratio looking extreme on a standalone basis. This is the correct mechanical outcome of the rule, but it is worth being explicit about: <strong>do not interpret a clean Safety Score here as meaning the balance sheet is conservative</strong> — it means the rule's growth-test successfully distinguishes "highly levered but growing" from "highly levered and stagnant." Total debt is $72.8B against a $382B market cap; interest coverage and cash generation (Q1 op cash flow $3.8B) are the more relevant solvency signals, and both are healthy.</div>
+
+  <div class="hdr">Structural Audit — SQ Qualifier Gates</div>
+  <table>
+    <colgroup><col style="width:22%"><col style="width:56%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Gate</th><th>Test</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>7.1.1 Sustainability</td><td>Yield 3.20% &lt; 5% — no Secular Decline trigger</td><td><span class="badge badge-pass">PASS</span></td></tr>
+      <tr><td>7.1.8 Buyback Auth.</td><td>$1.1B buybacks in Q1 funded from $3.8B operating cash flow, not debt issuance for buybacks specifically (the $8B note issuance funds M&amp;A/IPR&amp;D, not repurchases). P/E 18x &gt; 15x trigger, but buybacks are cash-funded, not debt-funded — CLEAR</td><td><span class="badge badge-pass">PASS</span></td></tr>
+      <tr><td>7.1.9 Ghost Yield</td><td>Div/FCF: ~$3.1B quarterly dividends vs. $3.8B quarterly operating cash flow (FCF after capex still comfortably covers) — well under 90% threshold</td><td><span class="badge badge-pass">PASS</span></td></tr>
+      <tr><td>7.1.3 AI Displacement</td><td>Not applicable — biologics/immunology not subject to AI commoditization</td><td><span class="badge badge-pass">CLEAR</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="hdr">Debt / Rot Audit (Module 12) — Special Handling</div>
+  <div class="kv"><span class="kv-k">LT Debt/Capital</span><span class="kv-v">97.5% — exceeds 60% threshold on a headline basis</span></div>
+  <div class="kv"><span class="kv-k">Total Liabilities/Total Assets</span><span class="kv-v">Elevated given near-zero equity base, but this is structural (goodwill/intangibles-heavy balance sheet post-Allergan), not a Structural Rot signal in the distress sense</span></div>
+  <div class="kv"><span class="kv-k">Interest coverage</span><span class="kv-v grn">Operating income $4.82B vs. LT interest ~$2.9B annualized — coverage remains adequate; cash generation of $3.8B/quarter funds dividends, buybacks, and continued M&amp;A simultaneously</span></div>
+  <div class="kv"><span class="kv-k">Working capital</span><span class="kv-v">Negative working capital (d$9–14B) is typical for large pharma with high payables/rebate accruals — not a liquidity red flag on its own</span></div>
+  <div class="section-note">No Structural Rot flag applied. The framework's standard 90% Liabilities/Assets test and Buyback Sinkhole test are not mechanically meaningful for a company with this balance sheet structure — documenting the override explicitly per the VL Normal P/E guardrail (Section 6): treat headline leverage ratios with caution for post-M&amp;A capital structures and rely on cash flow coverage instead.</div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 1: Data Freshness</div>
+  <div class="kv"><span class="kv-k">VL Report Date</span><span class="kv-v">June 26, 2026 (current — within days of analysis date)</span></div>
+  <div class="kv"><span class="kv-k">Gate 1 Escalation</span><span class="kv-v grn">NOT triggered — VL report is current</span></div>
+  <div class="kv"><span class="kv-k">Q1 2026 actuals</span><span class="kv-v">$2.65 adjusted EPS (in line with VL's already-incorporated figure); revenue $15.0B, up 12.4% reported</span></div>
+  <div class="kv"><span class="kv-k">FY26 guidance</span><span class="kv-v">Management guiding $14.08–$14.28 adjusted EPS (includes $0.41 IPR&amp;D headwind); VL models $14.25, consistent with guidance midpoint</span></div>
+  <div class="kv"><span class="kv-k">Post-VL/recent news</span><span class="kv-v">RemeGen PD-1/VEGF bispecific deal closed ($650M upfront); Rinvoq alopecia areata submission; Skyrizi Crohn's combination Phase 2b data; FDA approval for Skinvive neck-line indication (June 2026); EHA 2026 venetoclax data (June 11–14)</span></div>
+  <div class="kv"><span class="kv-k">FG/VL Divergence</span><span class="kv-v">VL 2026E EPS $14.25 vs. FG-implied 18.12% Est. Annual ROR / 17.35% Growth Rate — directionally aligned, not in conflict; no &gt;25% divergence requiring dual-scenario treatment</span></div>
+  <div class="section-note">No override required. VL's anchor is fresh and the data is internally consistent. The $0.41/share IPR&amp;D headwind embedded in 2026 guidance is a recurring feature of ABBV's strategy (active business development), not a one-time charge — VL has already absorbed it into the $14.25 estimate.</div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 2: Segment Completeness</div>
+  <table>
+    <colgroup><col style="width:34%"><col style="width:14%"><col style="width:32%"><col style="width:20%"></colgroup>
+    <thead><tr><th>Segment/Franchise</th><th>% Rev (FY25)</th><th>Bear Assumption</th><th>Trough Contribution</th></tr></thead>
+    <tbody>
+      <tr><td>Immunology (Skyrizi + Rinvoq)</td><td>~42%</td><td>Growth decelerates to high-single-digits as the franchise matures past $25B run rate</td><td>Still the dominant growth engine even at reduced growth rate</td></tr>
+      <tr><td>Humira (legacy)</td><td>~7%</td><td>Continues -30 to -40% annual decline, approaches immateriality by 2027</td><td>Near-zero by 2028 — already priced in by both VL and management</td></tr>
+      <tr><td>Oncology (Imbruvica, Venclexta, Elahere, Epkinly)</td><td>~15%</td><td>Imbruvica continues double-digit decline from competition; newer ADCs offset partially</td><td>Modest net positive, not a key swing factor</td></tr>
+      <tr><td>Neuroscience (Vraylar, Botox Therapeutic, Ubrelvy, Qulipta)</td><td>~17%</td><td>Vraylar patent cliff risk later in decade; near-term growth intact</td><td>Continues contributing through lock-up horizon</td></tr>
+      <tr><td>Aesthetics (Botox Cosmetic, Juvederm, Skinvive)</td><td>~12%</td><td>Discretionary spending sensitive to macro/recession risk</td><td>Most cyclically exposed segment, but smallest by revenue</td></tr>
+      <tr><td>Eye Care &amp; Other</td><td>~7%</td><td>Stable, non-thesis-critical</td><td>Minimal impact either direction</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">Bear case portability test: even if Immunology growth decelerates meaningfully and Humira goes to zero, Oncology + Neuroscience + Aesthetics + Eye Care still represent ~51% of FY25 revenue growing modestly. The bear case requires Skyrizi/Rinvoq deceleration specifically, not Humira erosion (which is already fully discounted by everyone, including management and VL). <span class="grn">Bear case is portable but the real swing factor is concentrated in one franchise (Skyrizi/Rinvoq), which represents the single largest analytical risk to monitor.</span></div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 3: Platform Optionality</div>
+  <div class="kv"><span class="kv-k">Core IP</span><span class="kv-v">Immunology platform biology (IL-23 and JAK pathway expertise via Skyrizi/Rinvoq) extending into adjacent indications; active BD/M&amp;A engine continuously adding pipeline (Cerevel, ImmunoGen, RemeGen)</span></div>
+  <table>
+    <colgroup><col style="width:34%"><col style="width:22%"><col style="width:22%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Optionality Item</th><th>Status</th><th>Probability</th><th>Revenue Date</th></tr></thead>
+    <tbody>
+      <tr><td>Rinvoq alopecia areata indication</td><td>FDA submission filed</td><td><span class="badge badge-pass">High &gt;70%</span></td><td>2027</td></tr>
+      <tr><td>Skyrizi subcu induction in Crohn's</td><td>Approval decision pending this year</td><td><span class="badge badge-pass">High &gt;70%</span></td><td>2026–2027</td></tr>
+      <tr><td>Skyrizi + alpha-4 beta-7 Crohn's combo</td><td>Phase 2b data positive (2x endoscopic remission rate vs. monotherapy)</td><td><span class="badge badge-core">Medium ~50%</span></td><td>2029–2030 (Phase 3 required)</td></tr>
+      <tr><td>ABBV-295 amylin analog (obesity)</td><td>Early-stage, encouraging weight-loss data</td><td><span class="badge badge-warn">Low ~25%</span></td><td>2030+ (outside reliable lock-up window)</td></tr>
+      <tr><td>RemeGen PD-1/VEGF bispecific (oncology)</td><td>Deal closed, $650M upfront</td><td><span class="badge badge-core">Medium ~45%</span></td><td>2028–2029</td></tr>
+      <tr><td>Etentamig (multiple myeloma)</td><td>Regulatory submission expected by year-end, earlier than prior guidance</td><td><span class="badge badge-core">Medium ~55%</span></td><td>2027</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">High-probability items (Rinvoq alopecia, Skyrizi Crohn's induction) are already substantially reflected in management's 2026–2027 guidance trajectory and VL's $16.10 2027 EPS estimate — they support the Updated Base case rather than requiring a separate bull scenario. The obesity (ABBV-295) and oncology bispecific (RemeGen) optionality fall later in the lock-up horizon and are genuinely incremental — these justify the bull scenario and a modest platform premium. <strong>Platform premium of 10%</strong> applied to the bull EPS scenario, justified by: active, well-funded BD engine with a demonstrated track record (Cerevel, ImmunoGen integration already underway) plus credible early-stage obesity optionality not yet in consensus models.</div>
+
+  <div class="hdr">Module 13 — SQ Valuation Governor</div>
+  <table>
+    <colgroup><col style="width:32%"><col style="width:23%"><col style="width:23%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Input</th><th>VL Base</th><th>Updated Base</th><th>Bull (+ optionality)</th></tr></thead>
+    <tbody>
+      <tr><td>Forward EPS Growth (3–5yr)</td><td>~9.5% (VL '23-'25 to '29-'31 CAGR)</td><td>~11% (Skyrizi/Rinvoq trajectory + pipeline)</td><td>~13% (+ obesity/oncology optionality)</td></tr>
+      <tr><td>Current Yield</td><td>3.20%</td><td>3.20%</td><td>3.20%</td></tr>
+      <tr><td>Quality Score (avg VL/FG, scaled)</td><td>~14.4 (VL Normal P/E 14.41x basis) / FG 76</td><td>~15</td><td>~16</td></tr>
+      <tr><td>SQ Target P/E (formula)</td><td>~15.6x</td><td>~17.3x</td><td>~18.9x</td></tr>
+      <tr><td>Rule 9.1 MAV Cap</td><td>N/A (growth &gt;5%)</td><td>N/A</td><td>N/A</td></tr>
+      <tr><td>Platform Premium (bull, +10%)</td><td>—</td><td>—</td><td>20.8x</td></tr>
+      <tr><td><strong>Final SQ Target P/E</strong></td><td><strong>15.6x</strong></td><td><strong>17.3x</strong></td><td><strong>20.8x</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">VL's stated Normal P/E is 14.41x and Avg Ann'l P/E Ratio target is 16.0x — both broadly consistent with the SQ formula output. The stock currently trades at 18.07x blended P/E (per VL) against a 15.6–17.3x base-case fair value, suggesting modest current-multiple richness on trailing earnings — but this resolves quickly given the steep near-term EPS ramp (2025 $10.00 → 2026E $14.25, a 43% jump as the IPR&amp;D-heavy 2025 comparison normalizes).</div>
+
+  <div class="hdr">Module 14 — 2030 Back-Calc (Ultimate Arbiter)</div>
+  <table>
+    <colgroup><col style="width:26%"><col style="width:13%"><col style="width:14%"><col style="width:15%"><col style="width:14%"><col style="width:18%"></colgroup>
+    <thead><tr><th>Scenario</th><th>2030 EPS</th><th>Target P/E</th><th>2030 Price</th><th>+Div (4yr)</th><th>IRR from $216.49</th></tr></thead>
+    <tbody>
+      <tr><td>(a) VL Base</td><td>$18.50</td><td>15.6x</td><td>$288.60</td><td>$30.00</td><td class="grn">~10.5%</td></tr>
+      <tr><td>(b) Updated Base</td><td>$19.80</td><td>17.3x</td><td>$342.54</td><td>$30.50</td><td class="grn">~13.8%</td></tr>
+      <tr><td>(c) Bear (Skyrizi/Rinvoq deceleration)</td><td>$16.00</td><td>14.0x</td><td>$224.00</td><td>$28.50</td><td class="amb">~3.8%</td></tr>
+      <tr><td>(d) Bull (+ obesity/oncology optionality)</td><td>$22.50</td><td>20.8x</td><td>$468.00</td><td>$31.50</td><td class="red">~22.5%</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">The VL Base scenario alone clears the 10% hurdle (~10.5%), and the Updated Base scenario clears it comfortably (~13.8%). Per the Decision Hierarchy: IRR ≥10% in the base case (not just the bull) qualifies the position for LEADERSHIP consideration, pending Safety and Quality gates — both of which pass. The bear case still produces a positive, if sub-hurdle, IRR (~3.8%) rather than capital destruction — this is a name where even a disappointing outcome doesn't produce a disaster, which is a meaningfully different risk profile than EMN's bear case.</div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 4: Bull Case Steel Man</div>
+  <div class="section-note">Gate 4 is mandatory only for SELL/AVOID/WAIT verdicts. This is a BUY verdict, so the full Steel Man table is not required — but per Rule AA-3 (symmetry), a brief two-sided check is still warranted given the position's size and growth-sleeve designation.</div>
+  <div class="adv">
+    <div class="adv-lbl">Adversarial Analyst — Quick Bear Check (Symmetry, Not Full Gate 4)</div>
+    <div class="adv-body">
+      <p>Before calling this LEADERSHIP, the obvious objection: this is a company whose flagship franchise replacement (Skyrizi + Rinvoq) already cleared its 2027 target two years early at $25.9B combined. Pulling growth forward this fast raises the bar for what "beating expectations" looks like going forward — the law of large numbers eventually applies even to a $26B franchise growing at 20%+. The stock's own multiple (18x blended trailing P/E) is not cheap for a company with negative book equity and 97.5% leverage on a capital basis, however structurally explained that leverage is.</p>
+      <p>Counterpoint: management has now beaten or met guidance through multiple quarters of Humira's worst erosion years, the IPR&amp;D headwind is a deliberate reinvestment choice rather than a forced cost, and 32–46 sell-side analysts (a wide, well-covered base) maintain Buy ratings with targets averaging $250+ — a 15–23% premium to current price, independent of this model. The Skyrizi/Rinvoq deceleration risk is real but is already showing up in the deceleration from 30%+ early growth to the still-strong 20–29% range seen in Q1 2026 — this is normal franchise maturation, not a warning sign of an imminent cliff.</p>
+    </div>
+  </div>
+
+  <div class="hdr">Classification &amp; Unified Verdict</div>
+  <table>
+    <colgroup><col style="width:40%"><col style="width:60%"></colgroup>
+    <tbody>
+      <tr><td>1. Safety Check (≥6.0, no Rot)</td><td><span class="badge badge-pass">PASS — 8.0/10</span></td></tr>
+      <tr><td>2. Quality Check (SQ Target P/E)</td><td><span class="badge badge-neutral">17.3x base / 20.8x bull</span></td></tr>
+      <tr><td>3. Hurdle Check (IRR ≥10% base)</td><td><span class="badge badge-pass">PASS — 10.5% VL Base, 13.8% Updated Base</span></td></tr>
+      <tr><td>Classification</td><td><span class="badge badge-buy">LEADERSHIP</span> — all three gates clear in the base case, not just the bull scenario</td></tr>
+    </tbody>
+  </table>
+
+  <div class="hdr">Tri-Line Audit</div>
+  <div class="triline">
+    <div class="triline-lbl">Engine</div>
+    <div class="triline-body">Skyrizi and Rinvoq have replaced Humira faster and more completely than almost any analyst modeled three years ago — the combined franchise hit $25.9B in 2025, already past management's original 2027 target. Q1 2026 showed Skyrizi up 29%, Rinvoq up 20%, still growing off an enormous base. Neuroscience (Vraylar) and aesthetics (Botox) provide diversified, non-correlated growth legs. The pipeline (Crohn's combination data, alopecia indication, obesity optionality, oncology bispecifics) gives multiple shots at extending growth into the 2028–2031 window the lock-up needs.</div>
+  </div>
+  <div class="triline">
+    <div class="triline-lbl">Friction</div>
+    <div class="triline-body">Humira continues declining (-40% in Q1) but is now small enough (~7% of revenue) to be a rounding error rather than a swing factor. The real friction is multiple-related: the stock trades at 18x trailing earnings against a 15.6–17.3x base-case fair value, meaning some of the easy multiple-expansion thesis has already played out — most of the remaining return needs to come from EPS growth, not re-rating. The unusual capital structure (97.5% debt/capital, near-zero equity) is a permanent feature investors must accept rather than a transient risk, and it means ABBV has less balance sheet flexibility for a large transformative acquisition than a company with a clean balance sheet would.</div>
+  </div>
+  <div class="triline">
+    <div class="triline-lbl">Exit</div>
+    <div class="triline-body">By 2030, if Skyrizi/Rinvoq settle into high-single-digit growth (still very large numbers off a $26B+ base) and the pipeline delivers even 2 of the 4 medium-probability optionality items (Crohn's combo, RemeGen bispecific, alopecia, etentamig), EPS of $18.50–$19.80 at a 15.6–17.3x multiple implies $289–$343 terminal value. Add ~$30 in dividends over the period (current $6.92/yr growing to an estimated $7.62+ by 2028) → total return of $319–$373 from $216 entry. This clears the 10% hurdle comfortably in the base case and would deliver true LEADERSHIP-tier compounding if the bull-case optionality (obesity, additional oncology bispecifics) also lands.</div>
+  </div>
+
+  <div class="verdict-block" style="margin-top:1.25rem;">
+    <div class="verdict-title">&#10003; BUY (phased entry) — LEADERSHIP</div>
+    <div class="verdict-sub">
+      Current price $216.49 sits below VL's 18-month midpoint target ($284) and below the broad analyst consensus target (~$250–256). No VL High Target Breach. Base case IRR clears the 10% hurdle without relying on bull-case optionality — this is a genuine LEADERSHIP qualifier, not a CORE-with-bull-case-only designation.<br><br>
+      <strong>Suggested approach:</strong> Phased entry rather than a single lump-sum buy, given the stock's 18x trailing multiple is not deeply discounted and Beta is low (0.65) but the position would be sizeable in the growth sleeve. Full position sizing eligible per Section 10 (10–15% for LEADERSHIP positions), subject to overall diversification limits.
+    </div>
+  </div>
+
+  <div class="footer-note">Upgrade triggers: Crohn's Phase 3 initiation confirmed; alopecia approval; obesity Phase 2 data readout positive. Downgrade triggers: Skyrizi/Rinvoq quarterly growth decelerates below 15%; major patent litigation loss; large debt-funded acquisition that meaningfully changes leverage profile beyond current structural baseline.<br><br>
+  Hybrid Portfolio Architect V4.1 — DSM Engine &middot; Generated for personal use &middot; Not financial advice</div>
+
+</div>
+</body>
+</html>
